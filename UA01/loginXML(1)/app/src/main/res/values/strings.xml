@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">loginXML</string>
+    <string name="bienvenido">¡Bienvenido, %1$s!</string>
+</resources>
